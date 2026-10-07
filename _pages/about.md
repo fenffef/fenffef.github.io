@@ -21,7 +21,7 @@ redirect_from:
 # 😊 About me
 I received my Ph.D. degree in Cyber Security from Jinan University, where I was supervised by Prof. [Tianlong Gu](https://scholar.google.com/citations?user=bH5C2hAAAAAJ), affiliated with the Engineering Research Center of Trustworthy Artificial Intelligence (Ministry of Education). I was also fortunate to be advised by AAAI Fellow Prof. [Bo An](https://personal.ntu.edu.sg/boan) at Nanyang Technological University (NTU), Singapore.
 
-I am currently a Postdoctoral Fellow at The Hong Kong Polytechnic University (PolyU), working with Prof. [Yang Liu](https://sites.google.com/site/yangliuveronica).
+I am currently a Postdoctoral Fellow at The Hong Kong Polytechnic University (PolyU), working with Prof. [Yang Liu](https://sites.google.com/site/yangliuveronica) and Prof. [Yang Qiang](https://www.polyu.edu.hk/dsai/people/academic-staff/yang-qiang/?sc_lang=en).
 
 Research interests:
 My research centers on advancing **Trustworthy AI**, with a focus on AI safety, value alignment, content moderation, and algorithmic fairness. Rather than treating these as isolated concepts, I actively integrate them into the study of complex architectures, investigating how to build safe and aligned multimodal learning models and recommender systems. Through collaborative research in these intersecting areas, my ultimate goal is to understand and enhance the capabilities of next-generation general AI, ensuring these systems are robust, reliable, and responsibly deployed in real-world applications.
