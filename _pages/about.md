@@ -42,7 +42,7 @@ I welcome collaborations with self-motivated students who share interests in tru
   
 
 # 🔥 News
-- 2026.12 One paper accepted by The Forty-First AAAI Conference on Artificial Intelligence (AAAI'2027).  🎉 Appreciate the efforts of the co-author @Dayang Liang.
+- 2026.12 One paper accepted by The Forty-First AAAI Conference on Artificial Intelligence (AAAI'2027).  🎉 Appreciate the efforts of the co-author @[Dayang Liang](https://scholar.google.com/citations?user=22qgorUAAAAJ&hl).
 - 2026.07 One paper accepted by Transactions on Dependable and Secure Computing (TDSC'2026).  🎉 Appreciate the efforts of the co-author @Chuqiao Zhou.
 - 2026.06 One paper accepted by Pattern Recognition (PR'2026).  🎉 Appreciate the efforts of the co-author @Mingfeng Feng and @Ning Zhang.
 - 2026.05 One paper accepted by The International Conference on Machine Learning (ICML'2026).  🎉 Appreciate the efforts of the co-author @Dr. [Shuai Zhao](https://shuaizhao95.github.io/) and @Dr. [Luwei Xiao](https://scholar.google.com/citations?user=UiWugpoAAAAJ&hl).
