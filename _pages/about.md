@@ -53,7 +53,7 @@ I welcome collaborations with self-motivated students who share interests in tru
 
 
 # 📝 Publications
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TAFFC 2027</div><img src='images/SADAT.png' alt="sym" width="90%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TAFFC 2027</div><img src='images/meamd.png' alt="sym" width="90%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Tianlong Gu, Ning Zhang, **Xuan Feng**✉, Liang Chang, Xuemin Wang. MEAMD: A Multi-perspective Vision-Language Framework for Ethically Aligned Meme Detection. Transactions on Affective Computing（TAFFC‘2027）
