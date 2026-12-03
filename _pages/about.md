@@ -47,7 +47,7 @@ I welcome collaborations with self-motivated students who share interests in tru
 - 2026.07 One paper accepted by Transactions on Dependable and Secure Computing (TDSC'2026).  🎉 Appreciate the efforts of the co-author @Chuqiao Zhou.
 - 2026.06 One paper accepted by Pattern Recognition (PR'2026).  🎉 Appreciate the efforts of the co-author @Mingfeng Feng and @Ning Zhang.
 - 2026.05 One paper accepted by The International Conference on Machine Learning (ICML'2026).  🎉 Appreciate the efforts of the co-author @Dr. [Shuai Zhao](https://shuaizhao95.github.io/) and @Dr. [Luwei Xiao](https://scholar.google.com/citations?user=UiWugpoAAAAJ&hl).
-- 2026.05 One paper accepted by The Transactions on Asian and Low-Resource Language Information Processing (TALLIP'2026).  🎉 Appreciate the efforts of the co-author @Yuan Yao.
+- 2026.05 One paper accepted by Transactions on Asian and Low-Resource Language Information Processing (TALLIP'2026).  🎉 Appreciate the efforts of the co-author @Yuan Yao.
 - 2026.04 One paper accepted by The 64th Annual Meeting of the Association for Computational Linguistics (ACL'2026). 🎉 Appreciate the efforts of the co-author @Dr. [Shuai Zhao](https://shuaizhao95.github.io/).
 - 2026.02 One paper accepted by Pattern Recognition (PR'2026).  🎉  Appreciate the efforts of the co-author @Dr. [Luwei Xiao](https://scholar.google.com/citations?user=UiWugpoAAAAJ&hl).
 
@@ -56,7 +56,7 @@ I welcome collaborations with self-motivated students who share interests in tru
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TAFFC 2027</div><img src='images/SADAT.png' alt="sym" width="90%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-Tianlong Gu, Ning Zhang, **Xuan Feng**✉, Liang Chang. MEAMD: A Multi-perspective Vision-Language Framework for Ethically Aligned Meme Detection. Transactions on Affective Computing（TAFFC‘2027）
+Tianlong Gu, Ning Zhang, **Xuan Feng**✉, Liang Chang, Xuemin Wang. MEAMD: A Multi-perspective Vision-Language Framework for Ethically Aligned Meme Detection. Transactions on Affective Computing（TAFFC‘2027）
 
 (Corresponding Author)
 
